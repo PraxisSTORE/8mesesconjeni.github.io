@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Felices 8 meses, mi amor</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background: #ffebf0;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3em;
+      color: #d6336c;
+      margin-top: 50px;
+    }
+
+    .botones, .galeria-botones {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .botones button, .galeria-botones button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      background-color: #ff4d79;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .botones button:hover, .galeria-botones button:hover {
+      background-color: #ff1a5c;
+    }
+
+    .seccion {
+      display: none;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .volver {
+      margin-top: 30px;
+      padding: 10px 20px;
+      font-size: 1em;
+      border: none;
+      background-color: #cc0052;
+      color: white;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+
+    .corazon {
+      position: fixed;
+      top: -10px;
+      color: #ff3366;
+      font-size: 20px;
+      animation: caer 5s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes caer {
+      0% { transform: translateY(-10px); opacity: 1; }
+      100% { transform: translateY(100vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+ <audio id="musicaFondo" autoplay loop>
+    <source src="https://ik.imagekit.io/JeremyCubas/Cuco%20-%20Piel%20Canela%20(Audio).mp3?updatedAt=1749976012937" type="audio/mpeg">
+  </audio>
+</audio>
+
+  <h1 id="titulo">Felices 8 meses, mi amorcito ❤</h1>
+
+  <div class="botones" id="inicio">
+    <button onclick="mostrar('mensajes')">Mensajes de amor</button>
+    <button onclick="mostrar('historia')">Resumen de nuestra historia de amor</button>
+    <button onclick="mostrar('meses')">Mensaje por nuestros 8 meses</button>
+  </div>
+  <div class="galeria-botones" id="galeria">
+    <button onclick="mostrar('fotos_ella')">Fotos de mi amorcito</button>
+    <button onclick="mostrar('fotos_nosotros')">Fotos de nosotros</button>
+  </div>
+
+  <!-- Secciones ocultas -->
+  <div class="seccion" id="mensajes">
+    <h2>Mensajes de amor para vos 💌</h2>
+    <div id="contenedorMensajes"></div>
+    <button class="volver" onclick="volverInicio()">Volver</button>
+  </div>
+
+  <div class="seccion" id="historia">
+    <h2>Nuestra historia de amor</h2>
+    <p><h2>Feliz aniversario de 8 meses 🎉</h2>
+     <p>✨ Nuestra historia de amor ✨<p/>
+<p>Todo empezó sin que lo supiéramos. Tú estabas en una relación y yo era el nuevo del cole. Apenas cruzábamos palabras en el mine, pero de alguna forma ya te tenía presente.<p/>
+
+<p>El primer acercamiento real fue gracias al ajedrez. Clasificamos al torneo interescolar, y ahí empecé a conocerte de verdad. Vi tu forma de pensar, tu tranquilidad, esa mirada que siempre me atrapó. Desde ahí no pude dejar de pensar en ti.<p/>
+
+<p>Pasó un tiempo y, cuando ya estabas sola, me animé. Me declaré un dia en la salida, regalándote un ajedrez de madera y unas flores de cartulina hechas por mí. Fue mi forma de decirte todo lo que sentía. Y tu, al día siguiente, dijiste que sí. Ese día cambió mi vida.<p/>
+
+<p>Desde entonces todo se volvió más lindo. Nos fuimos conociendo de verdad: charlas, paseos, risas, silencios compartidos. Uno de los recuerdos más especiales que tengo fue esa jornada parroquial donde apoyaste tu cabeza en mi hombro… ahí sentí que todo tenía sentido.<p/>
+
+<p>Después vino ese paseo escolar inolvidable: pedaleamos en la laguna, fuimos al mini zoológico donde estaba el abestruz ese xd, jugamos a lanzar aros y no pudiste acertar en esas botellas de cifrut xd y nos sentamos en la orilla del río. Me descalcé, tu te reías… y aunque no lo dijimos en voz alta, algo fuerte ya nos unía.<p/>
+
+<p>Desde ahí todo creció: el cariño, el respeto, las salidas, los abrazos largos, los besos suaves y fuertes. Vivimos momentos íntimos que quedaron marcados en el alma. Cada detalle contigo es único, cada instante fue especial.<p/>
+
+<p>Sé que ahora estamos pasando por una etapa difícil con tus papás. Que ya no podemos vernos como antes, que todo se volvió más complicado. Pero también sé que lo nuestro es fuerte. Porque aún con todo en contra, seguimos acá. Porque en cada recreo, en cada mirada, en cada gesto tuyo, sigo encontrando el amor más real que conocí en mi vida.<p/>
+
+    <button class="volver" onclick="volverInicio()">Volver</button>
+  </div>
+
+  <div class="seccion" id="meses">
+    <h2>Feliz aniversario de 8 meses 🎉</h2>
+     <p>💖 Mensaje por nuestros 8 meses 💖
+<p>Hoy cumplimos 8 meses… y se siente como si el tiempo volara, pero también como si te conociera de toda la vida.<p/>
+
+<p>Ocho meses desde ese “sí” que me diste en el recreo. Desde ese día, mi mundo cambió. Empezó una historia que no se parece a ninguna, porque está escrita con nuestra forma de amar, con nuestras locuras, nuestros silencios, nuestras risas, y también nuestras lágrimas.<p/>
+
+<p>No ha sido fácil. Hemos pasado por cosas que a veces duelen, que a veces cansan. Pero si hay algo que tengo claro es que te volvería a elegir mil veces. Que todo lo vivido con vos vale cada segundo, cada espera, cada recreo compartido cuando no nos dejan más.<p/>
+
+<p>Amo la forma en la que me mirás. Amo tus mensajes, tus enojos, tus abrazos que me salvan. Amo todo lo que somos. Amo que aunque el mundo se ponga en contra, seguimos firmes. Seguimos eligiéndonos.<p/>
+
+<p>Gracias por estos 8 meses, por todo lo que me das, por enseñarme lo que es el amor real. Prometo seguir cuidándote, seguir luchando por nosotros, y seguir soñando con ese futuro donde estemos libres, tranquilos, juntos… y felices.<p/>
+
+<p>Porque lo nuestro no es un amor de colegio, es un amor de verdad.<p/>
+<p>Y lo mejor de todo… es que recién empieza.<p/>
+
+<p>Te amo, mi Jenifer. Gracias por estos 8 meses. 💗<p/>
+
+    <button class="volver" onclick="volverInicio()">Volver</button>
+  </div>
+
+  <div class="seccion" id="fotos_ella">
+     <h2>Fotos de mi amorcito 🥰</h2>
+    <div class="galeria">
+  <img src="https://i.ibb.co/Ps7GCWbV/Imagen-de-Whats-App-2025-06-14-a-las-16-24-50-7419f770.webp" alt="Jenifer 1">
+  <img src="https://i.ibb.co/5hwcD0dx/Imagen-de-Whats-App-2025-06-14-a-las-03-13-01-9f56ec87.jpg" alt="Jenifer 2">
+  <img src="https://i.ibb.co/m5wmv2dX/Imagen-de-Whats-App-2025-06-14-a-las-03-13-01-40ff5951.jpg" alt="Jenifer 3">
+  <img src="https://i.ibb.co/Vc0gYpPF/Imagen-de-Whats-App-2025-06-14-a-las-03-13-00-b9774240.jpg" alt="Jenifer 4">
+  <img src="https://i.ibb.co/tMt87b7f/Imagen-de-Whats-App-2025-06-12-a-las-23-02-05-cbbc3195.jpg" alt="Jenifer 5">
+  <img src="https://i.ibb.co/G42Sdr5T/Imagen-de-Whats-App-2025-06-14-a-las-16-24-59-b64a938a.jpg" alt="Jenifer 6">
+  <img src="https://i.ibb.co/p6rFngYh/Imagen-de-Whats-App-2025-06-14-a-las-16-24-52-16788aeb.jpg" alt="Jenifer 7">
+  <img src="https://i.ibb.co/cKqC86HJ/Imagen-de-Whats-App-2025-06-14-a-las-16-24-57-bea75a2d.jpg" alt="Jenifer 8">
+  <img src="https://i.ibb.co/pBVy4YVY/Imagen-de-Whats-App-2025-06-14-a-las-16-24-31-4125b8fb.jpg" alt="Jenifer 9">
+  <img src="https://i.ibb.co/KpmyHTNh/Imagen-de-Whats-App-2025-06-14-a-las-16-26-29-25899e94.jpg" alt="Jenifer 10">
+</div>
+    <button class="volver" onclick="volverInicio()">Volver</button>
+  </div>
+
+  <div class="seccion" id="fotos_nosotros">
+    <h2>Fotos de nosotros 💑</h2>
+    <p><div class="galeria">
+  <img src="https://i.ibb.co/nsQ9j7zs/Imagen-de-Whats-App-2025-06-14-a-las-17-02-13-5752ee17.jpg" alt="Jenifer 1">
+  <img src="https://i.ibb.co/672QHbDQ/Imagen-de-Whats-App-2025-06-14-a-las-17-02-01-c09f72f3.jpg" alt="Jenifer 2">
+  
+  <video controls>
+    <source src="https://ik.imagekit.io/JeremyCubas/clideo_editor_fa5f091a0c6a43a58667043a0b855497.mp4?updatedAt=1749974787815" alt="Jenifer 4">
+   <img src="https://i.ibb.co/XxbXhSjV/Imagen-de-Whats-App-2025-06-14-a-las-17-02-13-de769b8b.jpg" alt="Jenifer 4"> 
+  Tu navegador no soporta video.
+    </div>
+</video>
+    <button class="volver" onclick="volverInicio()">Volver</button>
+  </div>
+
+  <script>
+    function mostrar(id) {
+      document.getElementById("inicio").style.display = "none";
+      document.getElementById("galeria").style.display = "none";
+      document.getElementById("titulo").style.display = "none";
+
+      let secciones = document.querySelectorAll('.seccion');
+      secciones.forEach(sec => sec.style.display = 'none');
+
+      document.getElementById(id).style.display = 'block';
+
+      if (id === 'mensajes') {
+        const mensajes = [
+          "Eres el diamante más difícil de encontrar en mi mundo.",
+  "Desde que te conocí, mi corazón tiene redstone infinito.",
+  "Contigo no necesito armadura, ya me siento invencible.",
+  "Eres mi cofre lleno de tesoros, mi mejor loot.",
+  "Nuestra historia es más épica que una batalla en el End.",
+  "Eres más poderosa que April y más tierna que una pizza doble queso.",
+  "Mi corazón dice: ¡Cowabunga! cada vez que te veo.",
+  "Si fueras una tortuga ninja, serías la líder del equipo y mi crush mutante.",
+  "Juntos vencemos cualquier Shredder que se meta entre nosotros.",
+  "Vos y yo somos como Michelangelo y su pizza: inseparables.",
+  "Tus labios son mi lugar favorito para perderme.",
+  "Tu cuerpo es como un mapa del tesoro… y yo ya encontré el X.",
+  "Contigo me prendo más rápido que un horno con carbón.",
+  "Cada roce tuyo es como un encantamiento nivel 100.",
+  "Tus caricias hacen que se me active el 'modo creativo'… y el salvaje también.",
+  "Nunca imaginé que ocho meses podían sentirse como un paraíso eterno.",
+  "Gracias por cada beso, cada mirada y cada locura juntos.",
+  "Te amo tanto que si fueras un mob, no dejaría que nadie más te tamee.",
+  "Ni en el Nether dejaría de buscarte si te perdiera.",
+  "Vos sos el mod más hermoso que tiene mi vida.",
+          "Cada vez que me tocas, siento que entro en modo creativo... y salvaje.",
+          "Tus labios son mi botón de encendido… y tus caricias, mi glitch favorito.",
+          "Cuando me mirás así… siento que mi joystick se descontrola.",
+          "Eres como un cofre secreto… pero ya tengo la llave y quiero abrirte todita.",
+          "Cada parte tuya tiene más poder que una poción de deseo infinita...",
+          "Contigo no hay descanso… solo misiones nocturnas en tu mundo prohibido."
+        ];
+
+        const contenedor = document.getElementById("contenedorMensajes");
+        contenedor.innerHTML = "";
+        mensajes.forEach(m => {
+          const p = document.createElement("p");
+       p.textContent = "💖 " + m;
+          contenedor.appendChild(p);
+        });
+      }
+    }
+
+    function volverInicio() {
+      document.getElementById("inicio").style.display = "flex";
+      document.getElementById("galeria").style.display = "flex";
+      document.getElementById("titulo").style.display = "block";
+      document.querySelectorAll('.seccion').forEach(sec => sec.style.display = 'none');
+    }
+
+    for (let i = 0; i < 100; i++) {
+      let corazon = document.createElement("div");
+      corazon.className = "corazon";
+      corazon.style.left = Math.random() * 100 + "vw";
+      corazon.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      corazon.innerText = "❤";
+      document.body.appendChild(corazon);
+    }
+  </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
